@@ -1,2 +1,1 @@
-# versionamento-
-Projeto da UC de versionamento SENAI
+Documentação do código
